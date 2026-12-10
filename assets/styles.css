@@ -1,0 +1,25 @@
+
+.desktop-nav {
+margin: auto;
+ display: flex;
+ justify-content: space-around;
+ max-width: 500px;
+}
+@media only screen and (max-width: 600px) {
+    .desktop-nav {
+        display: none;
+    }
+}
+
+@media only screen and (min-width: 600px){
+    .mobil-nav {
+        display:  none;
+    }
+}
+.column {
+display: flex;
+flex-direction: column;
+border: 1px solid black;
+max-width: 100%;
+
+}
